@@ -1,3 +1,5 @@
+## [1.239.93](https://github.com/RouHim/chwp/compare/1.239.92...1.239.93) (2026-12-30)
+
 ## [1.239.92](https://github.com/RouHim/chwp/compare/1.239.91...1.239.92) (2026-12-17)
 
 ## [1.239.91](https://github.com/RouHim/chwp/compare/1.239.90...1.239.91) (2026-12-15)
